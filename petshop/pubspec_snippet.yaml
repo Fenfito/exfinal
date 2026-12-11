@@ -1,0 +1,20 @@
+# Add to your pubspec.yaml (project name must be "petshop", or replace
+# the "package:petshop/" imports with your own package name).
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  get_it: ^8.0.0
+  sqflite: ^2.3.0
+  path: ^1.9.0
+
+dev_dependencies:
+  flutter_launcher_icons: ^0.14.1
+
+# App icon (put a 1024x1024 PNG at assets/icon/icon.png, then run:
+#   dart run flutter_launcher_icons)
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/icon/icon.png"
